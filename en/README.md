@@ -8,7 +8,7 @@ The official website is pandarin.me. Pandarin is not connected with other projec
 
 **[Website: pandarin.me](https://pandarin.me/en/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=top)**
 
-<img src="https://pandarin.me/partners/shots/en/1.webp" width="180" alt="Pandarin app: a Chinese course from zero with Fufu the panda"> <img src="https://pandarin.me/partners/shots/en/4.webp" width="180" alt="Pandarin app: an explanation after a mistake"> <img src="https://pandarin.me/partners/shots/en/5.webp" width="180" alt="Pandarin app: a Chinese tone check by voice"> <img src="https://pandarin.me/partners/shots/en/6.webp" width="180" alt="Pandarin app: writing Chinese characters with a finger">
+<img src="screenshots/1.webp" width="180" alt="Pandarin app: a Chinese course from zero with Fufu the panda"> <img src="screenshots/4.webp" width="180" alt="Pandarin app: an explanation after a mistake"> <img src="screenshots/5.webp" width="180" alt="Pandarin app: a Chinese tone check by voice"> <img src="screenshots/6.webp" width="180" alt="Pandarin app: writing Chinese characters with a finger">
 
 ## What is Pandarin
 

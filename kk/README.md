@@ -8,7 +8,7 @@
 
 **[Сайт: pandarin.me](https://pandarin.me/kk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=top)**
 
-<img src="https://pandarin.me/partners/shots/kk/1.webp" width="180" alt="Pandarin қосымшасы: Фуфу пандасымен нөлден қытай тілі курсы"> <img src="https://pandarin.me/partners/shots/kk/4.webp" width="180" alt="Pandarin қосымшасы: қатеден кейінгі түсіндірме"> <img src="https://pandarin.me/partners/shots/kk/5.webp" width="180" alt="Pandarin қосымшасы: тондарды дауыспен тексеру"> <img src="https://pandarin.me/partners/shots/kk/6.webp" width="180" alt="Pandarin қосымшасы: иероглифтерді саусақпен жазу">
+<img src="screenshots/1.webp" width="180" alt="Pandarin қосымшасы: Фуфу пандасымен нөлден қытай тілі курсы"> <img src="screenshots/4.webp" width="180" alt="Pandarin қосымшасы: қатеден кейінгі түсіндірме"> <img src="screenshots/5.webp" width="180" alt="Pandarin қосымшасы: тондарды дауыспен тексеру"> <img src="screenshots/6.webp" width="180" alt="Pandarin қосымшасы: иероглифтерді саусақпен жазу">
 
 ## Pandarin деген не
 

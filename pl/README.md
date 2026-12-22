@@ -8,7 +8,7 @@ Oficjalna strona to pandarin.me. Pandarin nie ma związku z innymi projektami o 
 
 **[Strona: pandarin.me](https://pandarin.me/pl/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=top)**
 
-<img src="https://pandarin.me/partners/shots/pl/1.webp" width="180" alt="Aplikacja Pandarin: kurs chińskiego od zera z pandą Fufu"> <img src="https://pandarin.me/partners/shots/pl/4.webp" width="180" alt="Aplikacja Pandarin: wyjaśnienie po błędzie"> <img src="https://pandarin.me/partners/shots/pl/5.webp" width="180" alt="Aplikacja Pandarin: sprawdzanie tonów głosem"> <img src="https://pandarin.me/partners/shots/pl/6.webp" width="180" alt="Aplikacja Pandarin: pisanie znaków palcem">
+<img src="screenshots/1.webp" width="180" alt="Aplikacja Pandarin: kurs chińskiego od zera z pandą Fufu"> <img src="screenshots/4.webp" width="180" alt="Aplikacja Pandarin: wyjaśnienie po błędzie"> <img src="screenshots/5.webp" width="180" alt="Aplikacja Pandarin: sprawdzanie tonów głosem"> <img src="screenshots/6.webp" width="180" alt="Aplikacja Pandarin: pisanie znaków palcem">
 
 ## Czym jest Pandarin
 

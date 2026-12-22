@@ -8,7 +8,7 @@
 
 **[Сайт: pandarin.me](https://pandarin.me/ru/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=top)**
 
-<img src="https://pandarin.me/partners/shots/ru/1.webp" width="180" alt="Приложение Pandarin: курс китайского с нуля с пандой Фуфу"> <img src="https://pandarin.me/partners/shots/ru/4.webp" width="180" alt="Приложение Pandarin: объяснение после ошибки"> <img src="https://pandarin.me/partners/shots/ru/5.webp" width="180" alt="Приложение Pandarin: проверка тонов голосом"> <img src="https://pandarin.me/partners/shots/ru/6.webp" width="180" alt="Приложение Pandarin: иероглифы пишут пальцем">
+<img src="screenshots/1.webp" width="180" alt="Приложение Pandarin: курс китайского с нуля с пандой Фуфу"> <img src="screenshots/4.webp" width="180" alt="Приложение Pandarin: объяснение после ошибки"> <img src="screenshots/5.webp" width="180" alt="Приложение Pandarin: проверка тонов голосом"> <img src="screenshots/6.webp" width="180" alt="Приложение Pandarin: иероглифы пишут пальцем">
 
 ## Что такое Pandarin
 
