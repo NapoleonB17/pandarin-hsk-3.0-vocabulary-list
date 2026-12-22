@@ -31,8 +31,12 @@ The official website is pandarin.me. Pandarin is not connected with other projec
 | HSK 1 | 300 | [Read](en/hsk-1-vocabulary-list.md) | [PDF to print](en/hsk-1-vocabulary-list.pdf) | [Table (CSV)](en/hsk-1-vocabulary-list.csv) |
 | HSK 2 | 200 | [Read](en/hsk-2-vocabulary-list.md) | [PDF to print](en/hsk-2-vocabulary-list.pdf) | [Table (CSV)](en/hsk-2-vocabulary-list.csv) |
 | HSK 3 | 500 | [Read](en/hsk-3-vocabulary-list.md) | [PDF to print](en/hsk-3-vocabulary-list.pdf) | [Table (CSV)](en/hsk-3-vocabulary-list.csv) |
+| HSK 4 | 1,000 | [Read](en/hsk-4-vocabulary-list.md) | [PDF to print](en/hsk-4-vocabulary-list.pdf) | [Table (CSV)](en/hsk-4-vocabulary-list.csv) |
+| HSK 5 | 1,600 | [Read](en/hsk-5-vocabulary-list.md) | [PDF to print](en/hsk-5-vocabulary-list.pdf) | [Table (CSV)](en/hsk-5-vocabulary-list.csv) |
 
 The words and pinyin follow the official HSK 3.0 syllabus (November 2025). The translations are by Pandarin. Updated: 2026-12-22.
+
+➡️ **[All 3,600 words of HSK 1–5 with six translations in one table (CSV)](hsk-3.0-vocabulary-all-languages.csv)**
 
 ## HSK 3.0 levels: how many words you need
 

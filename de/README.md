@@ -31,8 +31,12 @@ Die offizielle Website ist pandarin.me. Pandarin hat nichts mit anderen Projekte
 | HSK 1 | 300 | [Lesen](hsk-1-vocabulary-list.md) | [PDF zum Drucken](hsk-1-vocabulary-list.pdf) | [Tabelle (CSV)](hsk-1-vocabulary-list.csv) |
 | HSK 2 | 200 | [Lesen](hsk-2-vocabulary-list.md) | [PDF zum Drucken](hsk-2-vocabulary-list.pdf) | [Tabelle (CSV)](hsk-2-vocabulary-list.csv) |
 | HSK 3 | 500 | [Lesen](hsk-3-vocabulary-list.md) | [PDF zum Drucken](hsk-3-vocabulary-list.pdf) | [Tabelle (CSV)](hsk-3-vocabulary-list.csv) |
+| HSK 4 | 1.000 | [Lesen](hsk-4-vocabulary-list.md) | [PDF zum Drucken](hsk-4-vocabulary-list.pdf) | [Tabelle (CSV)](hsk-4-vocabulary-list.csv) |
+| HSK 5 | 1.600 | [Lesen](hsk-5-vocabulary-list.md) | [PDF zum Drucken](hsk-5-vocabulary-list.pdf) | [Tabelle (CSV)](hsk-5-vocabulary-list.csv) |
 
 Wörter und Pinyin nach dem offiziellen HSK-3.0-Lehrplan (November 2025). Übersetzung: Pandarin. Aktualisiert: 2026-12-22.
+
+➡️ **[Alle 3.600 Wörter von HSK 1–5 mit sechs Übersetzungen in einer Tabelle (CSV)](../hsk-3.0-vocabulary-all-languages.csv)**
 
 ## HSK-3.0-Stufen: So viele Wörter brauchst du
 

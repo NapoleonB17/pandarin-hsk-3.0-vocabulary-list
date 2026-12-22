@@ -31,8 +31,12 @@
 | HSK 1 | 300 | [Оқу](hsk-1-vocabulary-list.md) | [Басып шығаруға PDF](hsk-1-vocabulary-list.pdf) | [Кесте (CSV)](hsk-1-vocabulary-list.csv) |
 | HSK 2 | 200 | [Оқу](hsk-2-vocabulary-list.md) | [Басып шығаруға PDF](hsk-2-vocabulary-list.pdf) | [Кесте (CSV)](hsk-2-vocabulary-list.csv) |
 | HSK 3 | 500 | [Оқу](hsk-3-vocabulary-list.md) | [Басып шығаруға PDF](hsk-3-vocabulary-list.pdf) | [Кесте (CSV)](hsk-3-vocabulary-list.csv) |
+| HSK 4 | 1 000 | [Оқу](hsk-4-vocabulary-list.md) | [Басып шығаруға PDF](hsk-4-vocabulary-list.pdf) | [Кесте (CSV)](hsk-4-vocabulary-list.csv) |
+| HSK 5 | 1 600 | [Оқу](hsk-5-vocabulary-list.md) | [Басып шығаруға PDF](hsk-5-vocabulary-list.pdf) | [Кесте (CSV)](hsk-5-vocabulary-list.csv) |
 
 Сөздер мен пиньинь — HSK 3.0 ресми бағдарламасы бойынша (2025 жылғы қараша). Аударма — Pandarin. Жаңартылған күні: 2026-12-22.
+
+➡️ **[HSK 1–5 барлық 3 600 сөзі алты тілдегі аудармасымен бір кестеде (CSV)](../hsk-3.0-vocabulary-all-languages.csv)**
 
 ## HSK 3.0 деңгейлері: қанша сөз керек
 

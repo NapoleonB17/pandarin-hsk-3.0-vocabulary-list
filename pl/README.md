@@ -31,8 +31,12 @@ Oficjalna strona to pandarin.me. Pandarin nie ma związku z innymi projektami o 
 | HSK 1 | 300 | [Czytaj](hsk-1-vocabulary-list.md) | [PDF do druku](hsk-1-vocabulary-list.pdf) | [Tabela (CSV)](hsk-1-vocabulary-list.csv) |
 | HSK 2 | 200 | [Czytaj](hsk-2-vocabulary-list.md) | [PDF do druku](hsk-2-vocabulary-list.pdf) | [Tabela (CSV)](hsk-2-vocabulary-list.csv) |
 | HSK 3 | 500 | [Czytaj](hsk-3-vocabulary-list.md) | [PDF do druku](hsk-3-vocabulary-list.pdf) | [Tabela (CSV)](hsk-3-vocabulary-list.csv) |
+| HSK 4 | 1 000 | [Czytaj](hsk-4-vocabulary-list.md) | [PDF do druku](hsk-4-vocabulary-list.pdf) | [Tabela (CSV)](hsk-4-vocabulary-list.csv) |
+| HSK 5 | 1 600 | [Czytaj](hsk-5-vocabulary-list.md) | [PDF do druku](hsk-5-vocabulary-list.pdf) | [Tabela (CSV)](hsk-5-vocabulary-list.csv) |
 
 Słowa i pinyin według oficjalnego programu HSK 3.0 (listopad 2025). Tłumaczenie: Pandarin. Aktualizacja: 2026-12-22.
+
+➡️ **[Wszystkie 3 600 słów HSK 1–5 z sześcioma tłumaczeniami w jednej tabeli (CSV)](../hsk-3.0-vocabulary-all-languages.csv)**
 
 ## Poziomy HSK 3.0: ile słów trzeba znać
 

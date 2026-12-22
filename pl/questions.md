@@ -48,7 +48,7 @@ Nie. Pandarin to niezależna aplikacja i nie ma związku z organizatorami egzami
 
 ### Gdzie pobrać listę słówek HSK 3.0 w PDF?
 
-Tutaj, za darmo i bez rejestracji: HSK 1, 2 i 3 w PDF do druku i w tabeli. Pliki są na [stronie głównej](README.md).
+Tutaj, za darmo i bez rejestracji: HSK od 1 do 5 w PDF do druku i w tabeli. Pliki są na [stronie głównej](README.md).
 
 ### Czy mogę użyć ich na lekcji, w swojej aplikacji albo na stronie?
 

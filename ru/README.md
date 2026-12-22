@@ -31,8 +31,12 @@
 | HSK 1 | 300 | [Читать](hsk-1-vocabulary-list.md) | [PDF для печати](hsk-1-vocabulary-list.pdf) | [Таблица (CSV)](hsk-1-vocabulary-list.csv) |
 | HSK 2 | 200 | [Читать](hsk-2-vocabulary-list.md) | [PDF для печати](hsk-2-vocabulary-list.pdf) | [Таблица (CSV)](hsk-2-vocabulary-list.csv) |
 | HSK 3 | 500 | [Читать](hsk-3-vocabulary-list.md) | [PDF для печати](hsk-3-vocabulary-list.pdf) | [Таблица (CSV)](hsk-3-vocabulary-list.csv) |
+| HSK 4 | 1 000 | [Читать](hsk-4-vocabulary-list.md) | [PDF для печати](hsk-4-vocabulary-list.pdf) | [Таблица (CSV)](hsk-4-vocabulary-list.csv) |
+| HSK 5 | 1 600 | [Читать](hsk-5-vocabulary-list.md) | [PDF для печати](hsk-5-vocabulary-list.pdf) | [Таблица (CSV)](hsk-5-vocabulary-list.csv) |
 
 Слова и пиньинь — по официальной программе HSK 3.0 (ноябрь 2025). Перевод — Pandarin. Обновлено: 2026-12-22.
+
+➡️ **[Все 3 600 слов HSK 1–5 с шестью переводами в одной таблице (CSV)](../hsk-3.0-vocabulary-all-languages.csv)**
 
 ## Уровни HSK 3.0: сколько слов нужно
 
