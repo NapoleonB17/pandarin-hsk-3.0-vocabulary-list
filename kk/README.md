@@ -33,10 +33,17 @@
 | HSK 3 | 500 | [Оқу](hsk-3-vocabulary-list.md) | [Басып шығаруға PDF](hsk-3-vocabulary-list.pdf) | [Кесте (CSV)](hsk-3-vocabulary-list.csv) |
 | HSK 4 | 1 000 | [Оқу](hsk-4-vocabulary-list.md) | [Басып шығаруға PDF](hsk-4-vocabulary-list.pdf) | [Кесте (CSV)](hsk-4-vocabulary-list.csv) |
 | HSK 5 | 1 600 | [Оқу](hsk-5-vocabulary-list.md) | [Басып шығаруға PDF](hsk-5-vocabulary-list.pdf) | [Кесте (CSV)](hsk-5-vocabulary-list.csv) |
+| HSK 6 | 1 800 | [Оқу](hsk-6-vocabulary-list.md) | [Басып шығаруға PDF](hsk-6-vocabulary-list.pdf) | [Кесте (CSV)](hsk-6-vocabulary-list.csv) |
+| HSK 7–9 | 5 600 | [Оқу](hsk-7-9-vocabulary-list.md) | [Басып шығаруға PDF](hsk-7-9-vocabulary-list.pdf) | [Кесте (CSV)](hsk-7-9-vocabulary-list.csv) |
 
 Сөздер мен пиньинь — HSK 3.0 ресми бағдарламасы бойынша (2025 жылғы қараша). Аударма — Pandarin. Жаңартылған күні: 2026-12-22.
 
-➡️ **[HSK 1–5 барлық 3 600 сөзі алты тілдегі аудармасымен бір кестеде (CSV)](../hsk-3.0-vocabulary-all-languages.csv)**
+➡️ **[HSK 1–9 барлық 11 000 сөзі алты тілдегі аудармасымен бір кестеде (CSV)](../hsk-3.0-vocabulary-all-languages.csv)**
+
+## Пиньинь кестесі және жазу дәптері: басып шығаруға арналған PDF
+
+- **[Пиньинь кестесі: қытай тілінің барлық 407 буыны](pinyin-chart.md)** · [Басып шығаруға PDF](pinyin-chart.pdf)
+- **[HSK 1 жазу дәптері: сызық реті бар 248 иероглиф](hsk-1-writing-practice-sheets.pdf)** (PDF)
 
 ## HSK 3.0 деңгейлері: қанша сөз керек
 

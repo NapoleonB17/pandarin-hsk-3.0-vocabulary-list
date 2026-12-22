@@ -33,10 +33,17 @@ Die offizielle Website ist pandarin.me. Pandarin hat nichts mit anderen Projekte
 | HSK 3 | 500 | [Lesen](hsk-3-vocabulary-list.md) | [PDF zum Drucken](hsk-3-vocabulary-list.pdf) | [Tabelle (CSV)](hsk-3-vocabulary-list.csv) |
 | HSK 4 | 1.000 | [Lesen](hsk-4-vocabulary-list.md) | [PDF zum Drucken](hsk-4-vocabulary-list.pdf) | [Tabelle (CSV)](hsk-4-vocabulary-list.csv) |
 | HSK 5 | 1.600 | [Lesen](hsk-5-vocabulary-list.md) | [PDF zum Drucken](hsk-5-vocabulary-list.pdf) | [Tabelle (CSV)](hsk-5-vocabulary-list.csv) |
+| HSK 6 | 1.800 | [Lesen](hsk-6-vocabulary-list.md) | [PDF zum Drucken](hsk-6-vocabulary-list.pdf) | [Tabelle (CSV)](hsk-6-vocabulary-list.csv) |
+| HSK 7–9 | 5.600 | [Lesen](hsk-7-9-vocabulary-list.md) | [PDF zum Drucken](hsk-7-9-vocabulary-list.pdf) | [Tabelle (CSV)](hsk-7-9-vocabulary-list.csv) |
 
 Wörter und Pinyin nach dem offiziellen HSK-3.0-Lehrplan (November 2025). Übersetzung: Pandarin. Aktualisiert: 2026-12-22.
 
-➡️ **[Alle 3.600 Wörter von HSK 1–5 mit sechs Übersetzungen in einer Tabelle (CSV)](../hsk-3.0-vocabulary-all-languages.csv)**
+➡️ **[Alle 11.000 Wörter von HSK 1–9 mit sechs Übersetzungen in einer Tabelle (CSV)](../hsk-3.0-vocabulary-all-languages.csv)**
+
+## Pinyin-Tabelle und Schreibübungen: PDF zum Drucken
+
+- **[Pinyin-Tabelle: alle 407 chinesischen Silben](pinyin-chart.md)** · [PDF zum Drucken](pinyin-chart.pdf)
+- **[HSK 1 Schreibübungen: 248 Schriftzeichen mit Strichfolge](hsk-1-writing-practice-sheets.pdf)** (PDF)
 
 ## HSK-3.0-Stufen: So viele Wörter brauchst du
 

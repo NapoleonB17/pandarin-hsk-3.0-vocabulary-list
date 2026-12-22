@@ -33,10 +33,17 @@
 | HSK 3 | 500 | [Читать](hsk-3-vocabulary-list.md) | [PDF для печати](hsk-3-vocabulary-list.pdf) | [Таблица (CSV)](hsk-3-vocabulary-list.csv) |
 | HSK 4 | 1 000 | [Читать](hsk-4-vocabulary-list.md) | [PDF для печати](hsk-4-vocabulary-list.pdf) | [Таблица (CSV)](hsk-4-vocabulary-list.csv) |
 | HSK 5 | 1 600 | [Читать](hsk-5-vocabulary-list.md) | [PDF для печати](hsk-5-vocabulary-list.pdf) | [Таблица (CSV)](hsk-5-vocabulary-list.csv) |
+| HSK 6 | 1 800 | [Читать](hsk-6-vocabulary-list.md) | [PDF для печати](hsk-6-vocabulary-list.pdf) | [Таблица (CSV)](hsk-6-vocabulary-list.csv) |
+| HSK 7–9 | 5 600 | [Читать](hsk-7-9-vocabulary-list.md) | [PDF для печати](hsk-7-9-vocabulary-list.pdf) | [Таблица (CSV)](hsk-7-9-vocabulary-list.csv) |
 
 Слова и пиньинь — по официальной программе HSK 3.0 (ноябрь 2025). Перевод — Pandarin. Обновлено: 2026-12-22.
 
-➡️ **[Все 3 600 слов HSK 1–5 с шестью переводами в одной таблице (CSV)](../hsk-3.0-vocabulary-all-languages.csv)**
+➡️ **[Все 11 000 слов HSK 1–9 с шестью переводами в одной таблице (CSV)](../hsk-3.0-vocabulary-all-languages.csv)**
+
+## Таблица пиньиня и прописи иероглифов: PDF для печати
+
+- **[Таблица пиньиня: все 407 слогов китайского](pinyin-chart.md)** · [PDF для печати](pinyin-chart.pdf)
+- **[Прописи HSK 1: 248 иероглифов с порядком черт](hsk-1-writing-practice-sheets.pdf)** (PDF)
 
 ## Уровни HSK 3.0: сколько слов нужно
 

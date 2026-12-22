@@ -48,7 +48,7 @@ Nein. Pandarin ist eine unabhängige App und hat keine Verbindung zu den Veranst
 
 ### Wo kann ich die HSK-3.0-Vokabelliste als PDF herunterladen?
 
-Hier, kostenlos und ohne Anmeldung: HSK 1 bis 5 als PDF zum Drucken und als Tabelle. Die Dateien findest du auf der [Hauptseite](README.md).
+Hier, kostenlos und ohne Anmeldung: alle Stufen von HSK 1 bis 9 als PDF zum Drucken und als Tabelle. Die Dateien findest du auf der [Hauptseite](README.md).
 
 ### Darf ich sie im Unterricht, in meiner App oder auf meiner Website nutzen?
 

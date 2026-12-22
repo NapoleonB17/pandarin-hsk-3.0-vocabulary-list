@@ -48,7 +48,7 @@ No. Pandarin is an independent app and is not connected with the organisers of t
 
 ### Where can I download the HSK 3.0 vocabulary list as a PDF?
 
-Here, for free and without signing up: HSK 1 to 5 as a PDF to print and as a table. The files are on the [main page](README.md).
+Here, for free and without signing up: all levels, HSK 1 to 9, as a PDF to print and as a table. The files are on the [main page](README.md).
 
 ### Can I use them in class, in my app or on my site?
 
