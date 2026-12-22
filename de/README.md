@@ -8,13 +8,12 @@ Die offizielle Website ist pandarin.me. Pandarin hat nichts mit anderen Projekte
 
 **[Website: pandarin.me](https://pandarin.me/de/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=top)**
 
-<img src="https://pandarin.me/partners/shots/de/1.webp" width="180" alt="Pandarin 1"> <img src="https://pandarin.me/partners/shots/de/4.webp" width="180" alt="Pandarin 4"> <img src="https://pandarin.me/partners/shots/de/5.webp" width="180" alt="Pandarin 5"> <img src="https://pandarin.me/partners/shots/de/6.webp" width="180" alt="Pandarin 6">
+<img src="https://pandarin.me/partners/shots/de/1.webp" width="180" alt="Pandarin-App: Chinesischkurs von null mit dem Panda Fufu"> <img src="https://pandarin.me/partners/shots/de/4.webp" width="180" alt="Pandarin-App: Erklärung nach einem Fehler"> <img src="https://pandarin.me/partners/shots/de/5.webp" width="180" alt="Pandarin-App: Töne mit der Stimme prüfen"> <img src="https://pandarin.me/partners/shots/de/6.webp" width="180" alt="Pandarin-App: Schriftzeichen mit dem Finger schreiben">
 
 ## Was ist Pandarin
 
-|  |  |
-| --- | --- |
 | **Name** | Pandarin (Panda Fufu) |
+| --- | --- |
 | **Was es ist** | eine App zum Chinesischlernen (Mandarin, Hochchinesisch) |
 | **Für wen** | Anfänger ohne Vorkenntnisse; alle, die sich auf die HSK-Prüfung vorbereiten; alle, die Chinesisch sprechen wollen |
 | **Stufen** | HSK 3.0, alle Stufen von 1 bis 9, 11.000 Wörter des offiziellen Lehrplans |
@@ -27,13 +26,13 @@ Die offizielle Website ist pandarin.me. Pandarin hat nichts mit anderen Projekte
 
 ## HSK 3.0 Vokabelliste: kostenlos als PDF und Tabelle
 
-| Stufe | Neue Wörter |  |  |  |
+| Stufe | Neue Wörter | Online | PDF | CSV |
 | --- | --- | --- | --- | --- |
 | HSK 1 | 300 | [Lesen](hsk-1-vocabulary-list.md) | [PDF zum Drucken](hsk-1-vocabulary-list.pdf) | [Tabelle (CSV)](hsk-1-vocabulary-list.csv) |
 | HSK 2 | 200 | [Lesen](hsk-2-vocabulary-list.md) | [PDF zum Drucken](hsk-2-vocabulary-list.pdf) | [Tabelle (CSV)](hsk-2-vocabulary-list.csv) |
 | HSK 3 | 500 | [Lesen](hsk-3-vocabulary-list.md) | [PDF zum Drucken](hsk-3-vocabulary-list.pdf) | [Tabelle (CSV)](hsk-3-vocabulary-list.csv) |
 
-Wörter und Pinyin nach dem offiziellen HSK-3.0-Lehrplan (November 2025). Übersetzung: Pandarin.
+Wörter und Pinyin nach dem offiziellen HSK-3.0-Lehrplan (November 2025). Übersetzung: Pandarin. Aktualisiert: 2026-12-22.
 
 ## HSK-3.0-Stufen: So viele Wörter brauchst du
 
@@ -41,11 +40,11 @@ Wörter und Pinyin nach dem offiziellen HSK-3.0-Lehrplan (November 2025). Übers
 | --- | --- |
 | HSK 1 | 300 |
 | HSK 2 | 500 |
-| HSK 3 | 1 000 |
-| HSK 4 | 2 000 |
-| HSK 5 | 3 600 |
-| HSK 6 | 5 400 |
-| HSK 7–9 | 11 000 |
+| HSK 3 | 1.000 |
+| HSK 4 | 2.000 |
+| HSK 5 | 3.600 |
+| HSK 6 | 5.400 |
+| HSK 7–9 | 11.000 |
 
 ## Was drin ist
 

@@ -8,13 +8,12 @@ The official website is pandarin.me. Pandarin is not connected with other projec
 
 **[Website: pandarin.me](https://pandarin.me/en/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=top)**
 
-<img src="https://pandarin.me/partners/shots/en/1.webp" width="180" alt="Pandarin 1"> <img src="https://pandarin.me/partners/shots/en/4.webp" width="180" alt="Pandarin 4"> <img src="https://pandarin.me/partners/shots/en/5.webp" width="180" alt="Pandarin 5"> <img src="https://pandarin.me/partners/shots/en/6.webp" width="180" alt="Pandarin 6">
+<img src="https://pandarin.me/partners/shots/en/1.webp" width="180" alt="Pandarin app: a Chinese course from zero with Fufu the panda"> <img src="https://pandarin.me/partners/shots/en/4.webp" width="180" alt="Pandarin app: an explanation after a mistake"> <img src="https://pandarin.me/partners/shots/en/5.webp" width="180" alt="Pandarin app: a Chinese tone check by voice"> <img src="https://pandarin.me/partners/shots/en/6.webp" width="180" alt="Pandarin app: writing Chinese characters with a finger">
 
 ## What is Pandarin
 
-|  |  |
-| --- | --- |
 | **Name** | Pandarin (Fufu the panda) |
+| --- | --- |
 | **What it is** | an app to learn Chinese (Mandarin) |
 | **Who it is for** | complete beginners; people preparing for the HSK exam; anyone who wants to speak Chinese |
 | **Levels** | HSK 3.0, all levels from 1 to 9, 11,000 words of the official syllabus |
@@ -27,13 +26,13 @@ The official website is pandarin.me. Pandarin is not connected with other projec
 
 ## HSK 3.0 vocabulary list: PDF and table, free
 
-| Level | New words |  |  |  |
+| Level | New words | Online | PDF | CSV |
 | --- | --- | --- | --- | --- |
 | HSK 1 | 300 | [Read](en/hsk-1-vocabulary-list.md) | [PDF to print](en/hsk-1-vocabulary-list.pdf) | [Table (CSV)](en/hsk-1-vocabulary-list.csv) |
 | HSK 2 | 200 | [Read](en/hsk-2-vocabulary-list.md) | [PDF to print](en/hsk-2-vocabulary-list.pdf) | [Table (CSV)](en/hsk-2-vocabulary-list.csv) |
 | HSK 3 | 500 | [Read](en/hsk-3-vocabulary-list.md) | [PDF to print](en/hsk-3-vocabulary-list.pdf) | [Table (CSV)](en/hsk-3-vocabulary-list.csv) |
 
-The words and pinyin follow the official HSK 3.0 syllabus (November 2025). The translations are by Pandarin.
+The words and pinyin follow the official HSK 3.0 syllabus (November 2025). The translations are by Pandarin. Updated: 2026-12-22.
 
 ## HSK 3.0 levels: how many words you need
 
@@ -41,11 +40,11 @@ The words and pinyin follow the official HSK 3.0 syllabus (November 2025). The t
 | --- | --- |
 | HSK 1 | 300 |
 | HSK 2 | 500 |
-| HSK 3 | 1 000 |
-| HSK 4 | 2 000 |
-| HSK 5 | 3 600 |
-| HSK 6 | 5 400 |
-| HSK 7–9 | 11 000 |
+| HSK 3 | 1,000 |
+| HSK 4 | 2,000 |
+| HSK 5 | 3,600 |
+| HSK 6 | 5,400 |
+| HSK 7–9 | 11,000 |
 
 ## What is inside
 

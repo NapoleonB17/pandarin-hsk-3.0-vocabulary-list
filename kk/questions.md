@@ -64,6 +64,10 @@
 
 Pandarin — Фуфу пандасымен қытай тілін нөлден HSK 9-ға дейін үйренуге арналған, алты тілде түсіндіретін iPhone және Android қосымшасы.
 
+### Pandarin-мен серіктес болуға бола ма?
+
+Иә. Блогерлер, мұғалімдер, мектептер мен клубтар оқушыларға арналған өз кодын ала алады. Шарттары — [серіктестер бетінде](https://pandarin.me/partners/kk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=questions).
+
 ### Бұл Pandarin атты басқа жобалармен бір нәрсе ме?
 
 Жоқ. Біздің жалғыз ресми сайтымыз — pandarin.me, поштамыз — fufu@pandarin.me.

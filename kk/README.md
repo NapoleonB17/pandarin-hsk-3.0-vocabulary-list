@@ -8,13 +8,12 @@
 
 **[Сайт: pandarin.me](https://pandarin.me/kk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=top)**
 
-<img src="https://pandarin.me/partners/shots/kk/1.webp" width="180" alt="Pandarin 1"> <img src="https://pandarin.me/partners/shots/kk/4.webp" width="180" alt="Pandarin 4"> <img src="https://pandarin.me/partners/shots/kk/5.webp" width="180" alt="Pandarin 5"> <img src="https://pandarin.me/partners/shots/kk/6.webp" width="180" alt="Pandarin 6">
+<img src="https://pandarin.me/partners/shots/kk/1.webp" width="180" alt="Pandarin қосымшасы: Фуфу пандасымен нөлден қытай тілі курсы"> <img src="https://pandarin.me/partners/shots/kk/4.webp" width="180" alt="Pandarin қосымшасы: қатеден кейінгі түсіндірме"> <img src="https://pandarin.me/partners/shots/kk/5.webp" width="180" alt="Pandarin қосымшасы: тондарды дауыспен тексеру"> <img src="https://pandarin.me/partners/shots/kk/6.webp" width="180" alt="Pandarin қосымшасы: иероглифтерді саусақпен жазу">
 
 ## Pandarin деген не
 
-|  |  |
-| --- | --- |
 | **Атауы** | Pandarin (Фуфу пандасы) |
+| --- | --- |
 | **Бұл не** | қытай тілін үйренуге арналған қосымша |
 | **Кімге арналған** | нөлден бастайтындарға; HSK емтиханына дайындалатындарға; қытайша сөйлегісі келетіндерге |
 | **Деңгейлер** | HSK 3.0, 1-ден 9-ға дейінгі барлық деңгей, ресми бағдарламаның 11 000 сөзі |
@@ -27,13 +26,13 @@
 
 ## HSK 3.0 сөздер тізімі: PDF пен кестені тегін жүктеу
 
-| Деңгей | Жаңа сөздер |  |  |  |
+| Деңгей | Жаңа сөздер | Online | PDF | CSV |
 | --- | --- | --- | --- | --- |
 | HSK 1 | 300 | [Оқу](hsk-1-vocabulary-list.md) | [Басып шығаруға PDF](hsk-1-vocabulary-list.pdf) | [Кесте (CSV)](hsk-1-vocabulary-list.csv) |
 | HSK 2 | 200 | [Оқу](hsk-2-vocabulary-list.md) | [Басып шығаруға PDF](hsk-2-vocabulary-list.pdf) | [Кесте (CSV)](hsk-2-vocabulary-list.csv) |
 | HSK 3 | 500 | [Оқу](hsk-3-vocabulary-list.md) | [Басып шығаруға PDF](hsk-3-vocabulary-list.pdf) | [Кесте (CSV)](hsk-3-vocabulary-list.csv) |
 
-Сөздер мен пиньинь — HSK 3.0 ресми бағдарламасы бойынша (2025 жылғы қараша). Аударма — Pandarin.
+Сөздер мен пиньинь — HSK 3.0 ресми бағдарламасы бойынша (2025 жылғы қараша). Аударма — Pandarin. Жаңартылған күні: 2026-12-22.
 
 ## HSK 3.0 деңгейлері: қанша сөз керек
 

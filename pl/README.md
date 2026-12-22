@@ -8,13 +8,12 @@ Oficjalna strona to pandarin.me. Pandarin nie ma związku z innymi projektami o 
 
 **[Strona: pandarin.me](https://pandarin.me/pl/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=top)**
 
-<img src="https://pandarin.me/partners/shots/pl/1.webp" width="180" alt="Pandarin 1"> <img src="https://pandarin.me/partners/shots/pl/4.webp" width="180" alt="Pandarin 4"> <img src="https://pandarin.me/partners/shots/pl/5.webp" width="180" alt="Pandarin 5"> <img src="https://pandarin.me/partners/shots/pl/6.webp" width="180" alt="Pandarin 6">
+<img src="https://pandarin.me/partners/shots/pl/1.webp" width="180" alt="Aplikacja Pandarin: kurs chińskiego od zera z pandą Fufu"> <img src="https://pandarin.me/partners/shots/pl/4.webp" width="180" alt="Aplikacja Pandarin: wyjaśnienie po błędzie"> <img src="https://pandarin.me/partners/shots/pl/5.webp" width="180" alt="Aplikacja Pandarin: sprawdzanie tonów głosem"> <img src="https://pandarin.me/partners/shots/pl/6.webp" width="180" alt="Aplikacja Pandarin: pisanie znaków palcem">
 
 ## Czym jest Pandarin
 
-|  |  |
-| --- | --- |
 | **Nazwa** | Pandarin (panda Fufu) |
+| --- | --- |
 | **Co to jest** | aplikacja do nauki języka chińskiego (mandaryńskiego) |
 | **Dla kogo** | osoby zaczynające od zera; osoby przygotowujące się do egzaminu HSK; każdy, kto chce mówić po chińsku |
 | **Poziomy** | HSK 3.0, wszystkie poziomy od 1 do 9, 11 000 słów z oficjalnego programu |
@@ -27,13 +26,13 @@ Oficjalna strona to pandarin.me. Pandarin nie ma związku z innymi projektami o 
 
 ## Lista słówek HSK 3.0: pobierz za darmo PDF i tabelę
 
-| Poziom | Nowe słowa |  |  |  |
+| Poziom | Nowe słowa | Online | PDF | CSV |
 | --- | --- | --- | --- | --- |
 | HSK 1 | 300 | [Czytaj](hsk-1-vocabulary-list.md) | [PDF do druku](hsk-1-vocabulary-list.pdf) | [Tabela (CSV)](hsk-1-vocabulary-list.csv) |
 | HSK 2 | 200 | [Czytaj](hsk-2-vocabulary-list.md) | [PDF do druku](hsk-2-vocabulary-list.pdf) | [Tabela (CSV)](hsk-2-vocabulary-list.csv) |
 | HSK 3 | 500 | [Czytaj](hsk-3-vocabulary-list.md) | [PDF do druku](hsk-3-vocabulary-list.pdf) | [Tabela (CSV)](hsk-3-vocabulary-list.csv) |
 
-Słowa i pinyin według oficjalnego programu HSK 3.0 (listopad 2025). Tłumaczenie: Pandarin.
+Słowa i pinyin według oficjalnego programu HSK 3.0 (listopad 2025). Tłumaczenie: Pandarin. Aktualizacja: 2026-12-22.
 
 ## Poziomy HSK 3.0: ile słów trzeba znać
 

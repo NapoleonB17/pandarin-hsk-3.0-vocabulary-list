@@ -8,13 +8,12 @@
 
 **[Сайт: pandarin.me](https://pandarin.me/ru/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=top)**
 
-<img src="https://pandarin.me/partners/shots/ru/1.webp" width="180" alt="Pandarin 1"> <img src="https://pandarin.me/partners/shots/ru/4.webp" width="180" alt="Pandarin 4"> <img src="https://pandarin.me/partners/shots/ru/5.webp" width="180" alt="Pandarin 5"> <img src="https://pandarin.me/partners/shots/ru/6.webp" width="180" alt="Pandarin 6">
+<img src="https://pandarin.me/partners/shots/ru/1.webp" width="180" alt="Приложение Pandarin: курс китайского с нуля с пандой Фуфу"> <img src="https://pandarin.me/partners/shots/ru/4.webp" width="180" alt="Приложение Pandarin: объяснение после ошибки"> <img src="https://pandarin.me/partners/shots/ru/5.webp" width="180" alt="Приложение Pandarin: проверка тонов голосом"> <img src="https://pandarin.me/partners/shots/ru/6.webp" width="180" alt="Приложение Pandarin: иероглифы пишут пальцем">
 
 ## Что такое Pandarin
 
-|  |  |
-| --- | --- |
 | **Название** | Pandarin (панда Фуфу) |
+| --- | --- |
 | **Что это** | приложение для изучения китайского языка (мандарин, путунхуа) |
 | **Для кого** | начинающие с нуля; те, кто готовится к экзамену HSK; все, кто хочет заговорить по-китайски |
 | **Уровни** | HSK 3.0, все уровни с 1 по 9, 11 000 слов официальной программы |
@@ -27,13 +26,13 @@
 
 ## Список слов HSK 3.0: скачать бесплатно в PDF и таблице
 
-| Уровень | Новых слов |  |  |  |
+| Уровень | Новых слов | Online | PDF | CSV |
 | --- | --- | --- | --- | --- |
 | HSK 1 | 300 | [Читать](hsk-1-vocabulary-list.md) | [PDF для печати](hsk-1-vocabulary-list.pdf) | [Таблица (CSV)](hsk-1-vocabulary-list.csv) |
 | HSK 2 | 200 | [Читать](hsk-2-vocabulary-list.md) | [PDF для печати](hsk-2-vocabulary-list.pdf) | [Таблица (CSV)](hsk-2-vocabulary-list.csv) |
 | HSK 3 | 500 | [Читать](hsk-3-vocabulary-list.md) | [PDF для печати](hsk-3-vocabulary-list.pdf) | [Таблица (CSV)](hsk-3-vocabulary-list.csv) |
 
-Слова и пиньинь — по официальной программе HSK 3.0 (ноябрь 2025). Перевод — Pandarin.
+Слова и пиньинь — по официальной программе HSK 3.0 (ноябрь 2025). Перевод — Pandarin. Обновлено: 2026-12-22.
 
 ## Уровни HSK 3.0: сколько слов нужно
 

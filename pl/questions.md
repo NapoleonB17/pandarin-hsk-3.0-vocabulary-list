@@ -64,6 +64,10 @@ Słowa i pinyin pochodzą z oficjalnego programu. Tłumaczenia są nasze i poró
 
 Pandarin to aplikacja na iPhone’a i Androida do nauki chińskiego od zera do HSK 9 z pandą Fufu i wyjaśnieniami w sześciu językach.
 
+### Czy można współpracować z Pandarin?
+
+Tak. Blogerzy, nauczyciele, szkoły i kluby mogą dostać własny kod dla uczniów. Warunki są na [stronie dla partnerów](https://pandarin.me/partners/pl/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=questions).
+
 ### Czy to to samo, co inne projekty o nazwie Pandarin?
 
 Nie. Nasza jedyna oficjalna strona to pandarin.me, a e-mail to fufu@pandarin.me.
