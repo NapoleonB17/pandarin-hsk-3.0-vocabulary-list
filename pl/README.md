@@ -36,7 +36,7 @@ Oficjalna strona to pandarin.me. Pandarin nie ma związku z innymi projektami o 
 | HSK 6 | 1 800 | [Czytaj](hsk-6-vocabulary-list.md) | [PDF do druku](hsk-6-vocabulary-list.pdf) | [Tabela (CSV)](hsk-6-vocabulary-list.csv) |
 | HSK 7–9 | 5 600 | [Czytaj](hsk-7-9-vocabulary-list.md) | [PDF do druku](hsk-7-9-vocabulary-list.pdf) | [Tabela (CSV)](hsk-7-9-vocabulary-list.csv) |
 
-Słowa i pinyin według oficjalnego programu HSK 3.0 (listopad 2025). Tłumaczenie: Pandarin. Aktualizacja: 2026-12-22.
+Słowa i pinyin według oficjalnego programu HSK 3.0 (listopad 2025). Tłumaczenie: Pandarin. Aktualizacja: 2026-12-26.
 
 ➡️ **[Wszystkie 11 000 słów HSK 1–9 z sześcioma tłumaczeniami w jednej tabeli (CSV)](../hsk-3.0-vocabulary-all-languages.csv)**
 
@@ -131,6 +131,14 @@ Wyjaśnienie w twoim języku po każdym błędzie, całe HSK 1–9 w jednym kurs
 - [Chiński dla dzieci: jak zacząć](https://pandarin.me/chinese-for-kids/pl/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Jak zacząć naukę chińskiego z dzieckiem: ile ćwiczyć, pierwsze słowa z pinyinem, pięć domowych zabaw, egzamin YCT i jak nie zniechęcić.
 - [Nauka chińskiego z dramami](https://pandarin.me/learn-chinese-with-dramas/pl/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Jak uczyć się chińskiego z dram: od których seriali zacząć, jak oglądać z napisami z pinyinem i 8 zwrotów, które słychać prawie w każdym odcinku.
 - [Jak uczyć chińskiego: plan lekcji](https://pandarin.me/how-to-teach-chinese/pl/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Jak prowadzić lekcje chińskiego jeden na jeden: plan na 60 minut, co zapisywać, ile nowych słów dawać i jakie zadania domowe uczniowie naprawdę robią.
+- [Chińskie imiona żeńskie i męskie](https://pandarin.me/chinese-names/pl/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Prawdziwe chińskie imiona ze znakami, pinyinem i znaczeniem: 13 żeńskich, 16 męskich i 12 klasycznych. Na podstawie oficjalnych raportów z Chin.
+- [Słówka HSK 2: lista z tłumaczeniem](https://pandarin.me/hsk-2-words/pl/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Wszystkie nowe słówka HSK 2 według programu HSK 3.0 (200): znaki, pinyin i tłumaczenie. Do tego: jak wygląda egzamin i jak uczyć się słówek.
+- [Słówka HSK 3: lista z tłumaczeniem](https://pandarin.me/hsk-3-words/pl/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Wszystkie nowe słówka HSK 3 według programu HSK 3.0 (500): znaki, pinyin i tłumaczenie. Do tego: jak wygląda egzamin i jak uczyć się słówek.
+- [Słówka HSK 4: lista z tłumaczeniem](https://pandarin.me/hsk-4-words/pl/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Wszystkie nowe słówka HSK 4 według programu HSK 3.0 (1000): znaki, pinyin i tłumaczenie. Do tego: jak wygląda egzamin i jak uczyć się słówek.
+- [„Kocham cię” po chińsku](https://pandarin.me/i-love-you-in-chinese/pl/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — „Kocham cię” po chińsku to 我爱你 wǒ ài nǐ. Sprawdź wymowę, co odpowiedzieć, kiedy lepiej powiedzieć „lubię cię” i dlaczego 520 oznacza miłość.
+- [„Dziękuję” po chińsku: wymowa i zapis](https://pandarin.me/thank-you-in-chinese/pl/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — „Dziękuję” po chińsku to 谢谢 xièxie. Sprawdź wymowę, jak powiedzieć „bardzo dziękuję” i co odpowiedzieć, gdy ktoś dziękuje tobie.
+- [Chińskie nazwiska: lista z pinyinem](https://pandarin.me/chinese-surnames/pl/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — 20 najczęstszych chińskich nazwisk ze znakami, pinyinem i znaczeniem: Wang, Li, Zhang, Liu, Chen. I dlaczego Chen oraz Chan to jedno nazwisko.
+- [„Wszystkiego najlepszego” po chińsku](https://pandarin.me/happy-birthday-in-chinese/pl/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Życzenia urodzinowe po chińsku to 生日快乐 shēngrì kuàilè. Sprawdź wymowę, gotowe życzenia, piosenkę i dlaczego nie daje się zegara w prezencie.
 - [Jak uczyć się chińskiego: porównanie](https://pandarin.me/compare/pl/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Uczciwe porównanie sposobów nauki chińskiego od zera: korepetycje, podręcznik, filmy i seriale, aplikacja. Co daje każdy z nich i jak je łączyć.
 
 ---

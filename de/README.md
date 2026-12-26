@@ -36,7 +36,7 @@ Die offizielle Website ist pandarin.me. Pandarin hat nichts mit anderen Projekte
 | HSK 6 | 1.800 | [Lesen](hsk-6-vocabulary-list.md) | [PDF zum Drucken](hsk-6-vocabulary-list.pdf) | [Tabelle (CSV)](hsk-6-vocabulary-list.csv) |
 | HSK 7–9 | 5.600 | [Lesen](hsk-7-9-vocabulary-list.md) | [PDF zum Drucken](hsk-7-9-vocabulary-list.pdf) | [Tabelle (CSV)](hsk-7-9-vocabulary-list.csv) |
 
-Wörter und Pinyin nach dem offiziellen HSK-3.0-Lehrplan (November 2025). Übersetzung: Pandarin. Aktualisiert: 2026-12-22.
+Wörter und Pinyin nach dem offiziellen HSK-3.0-Lehrplan (November 2025). Übersetzung: Pandarin. Aktualisiert: 2026-12-26.
 
 ➡️ **[Alle 11.000 Wörter von HSK 1–9 mit sechs Übersetzungen in einer Tabelle (CSV)](../hsk-3.0-vocabulary-all-languages.csv)**
 
@@ -131,6 +131,14 @@ Eine Erklärung in deiner Sprache nach jedem Fehler, das ganze HSK 1–9 in eine
 - [Chinesisch für Kinder: So geht es los](https://pandarin.me/chinese-for-kids/de/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Chinesisch mit Kindern lernen: wie lange ihr übt, erste Wörter mit Pinyin, fünf Spiele für zu Hause, die Prüfung YCT und wie es Spaß macht.
 - [Chinesisch lernen mit Serien](https://pandarin.me/learn-chinese-with-dramas/de/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Chinesisch lernen mit Serien: welche Dramen für den Anfang passen, wie du mit Pinyin-Untertiteln schaust und 8 Sätze aus fast jeder Folge.
 - [Chinesisch unterrichten: Unterrichtsplan](https://pandarin.me/how-to-teach-chinese/de/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Chinesisch im Einzelunterricht: ein Plan für 60 Minuten, was du notierst, wie viele neue Wörter passen und welche Hausaufgaben wirklich gemacht werden.
+- [Chinesische Namen für Mädchen und Jungen](https://pandarin.me/chinese-names/de/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Echte chinesische Vornamen mit Schriftzeichen, Pinyin und Bedeutung: 13 weiblich, 16 männlich, 12 Klassiker. Nach den offiziellen Berichten aus China.
+- [HSK 2 Wortliste mit Pinyin](https://pandarin.me/hsk-2-words/de/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Alle 200 neuen Wörter für HSK 2 nach HSK 3.0: Schriftzeichen, Pinyin und Bedeutung. Dazu: So läuft die Prüfung und so lernst du die Wörter.
+- [HSK 3 Wortliste mit Pinyin](https://pandarin.me/hsk-3-words/de/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Alle 500 neuen Wörter für HSK 3 nach HSK 3.0: Schriftzeichen, Pinyin und Bedeutung. Dazu: So läuft die Prüfung und so lernst du die Wörter.
+- [HSK 4 Wortliste mit Pinyin](https://pandarin.me/hsk-4-words/de/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Alle 1000 neuen Wörter für HSK 4 nach HSK 3.0: Schriftzeichen, Pinyin und Bedeutung. Dazu: So läuft die Prüfung und so lernst du die Wörter.
+- [„Ich liebe dich“ auf Chinesisch](https://pandarin.me/i-love-you-in-chinese/de/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — „Ich liebe dich“ auf Chinesisch heißt 我爱你 wǒ ài nǐ. So sprichst du es aus, so antwortest du, und darum steht die Zahl 520 für Liebe.
+- [„Danke“ auf Chinesisch, mit Pinyin](https://pandarin.me/thank-you-in-chinese/de/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — „Danke“ auf Chinesisch heißt 谢谢 xièxie. So sprichst du es aus, so sagst du „vielen Dank“, und das antwortest du, wenn dir jemand dankt.
+- [Chinesische Nachnamen: Liste mit Pinyin](https://pandarin.me/chinese-surnames/de/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Die 20 häufigsten chinesischen Nachnamen mit Schriftzeichen, Pinyin und Bedeutung: Wang, Li, Zhang, Liu, Chen. Und warum Chen und Chan dasselbe sind.
+- [„Alles Gute zum Geburtstag“ auf Chinesisch](https://pandarin.me/happy-birthday-in-chinese/de/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — „Alles Gute zum Geburtstag“ heißt auf Chinesisch 生日快乐 shēngrì kuàilè. Mit Aussprache, Wünschen, Lied und einem Geschenk, das du meiden solltest.
 - [Chinesisch lernen: Wege im Vergleich](https://pandarin.me/compare/de/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Ehrlicher Vergleich: Chinesisch von null lernen mit Nachhilfe, Lehrbuch, Filmen und Serien oder App. Was jeder Weg bringt und wie du sie kombinierst.
 
 ---

@@ -36,7 +36,7 @@
 | HSK 6 | 1 800 | [Читать](hsk-6-vocabulary-list.md) | [PDF для печати](hsk-6-vocabulary-list.pdf) | [Таблица (CSV)](hsk-6-vocabulary-list.csv) |
 | HSK 7–9 | 5 600 | [Читать](hsk-7-9-vocabulary-list.md) | [PDF для печати](hsk-7-9-vocabulary-list.pdf) | [Таблица (CSV)](hsk-7-9-vocabulary-list.csv) |
 
-Слова и пиньинь — по официальной программе HSK 3.0 (ноябрь 2025). Перевод — Pandarin. Обновлено: 2026-12-22.
+Слова и пиньинь — по официальной программе HSK 3.0 (ноябрь 2025). Перевод — Pandarin. Обновлено: 2026-12-26.
 
 ➡️ **[Все 11 000 слов HSK 1–9 с шестью переводами в одной таблице (CSV)](../hsk-3.0-vocabulary-all-languages.csv)**
 
@@ -131,6 +131,14 @@ Pandarin готовится к выходу в App Store и Google Play. Цен�
 - [Китайский для детей: с чего начать](https://pandarin.me/chinese-for-kids/ru/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Как начать учить китайский с ребёнком: сколько заниматься, первые слова с пиньинем, игры дома, детский экзамен YCT и как не отбить интерес.
 - [Китайский по дорамам: как учить](https://pandarin.me/learn-chinese-with-dramas/ru/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Как учить китайский по дорамам: с каких сериалов начать, как смотреть с пиньинем и переводом, 8 фраз из каждой серии и ошибки новичков.
 - [Как преподавать китайский: план урока](https://pandarin.me/how-to-teach-chinese/ru/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Как вести уроки китайского один на один: план на 60 минут, что записывать, сколько слов давать, какую домашнюю работу задавать и как не терять учеников.
+- [Китайские имена: женские и мужские](https://pandarin.me/chinese-names/ru/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Настоящие китайские имена с иероглифами, пиньинем и значением: 13 женских, 16 мужских и 12 классических. Самые популярные имена Китая по данным полиции.
+- [Слова HSK 2: список с переводом](https://pandarin.me/hsk-2-words/ru/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Все 200 новых слов HSK 2 по программе HSK 3.0: иероглифы, пиньинь и перевод. Сколько иероглифов нужно, как устроен экзамен и как учить слова.
+- [Слова HSK 3: список с переводом](https://pandarin.me/hsk-3-words/ru/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Все 500 новых слов HSK 3 по программе HSK 3.0: иероглифы, пиньинь и перевод. Сколько иероглифов нужно, как устроен экзамен и как учить слова.
+- [Слова HSK 4: список с переводом](https://pandarin.me/hsk-4-words/ru/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Все 1000 новых слов HSK 4 по программе HSK 3.0: иероглифы, пиньинь и перевод. Сколько иероглифов нужно, как устроен экзамен и как учить слова.
+- [«Я тебя люблю» на китайском](https://pandarin.me/i-love-you-in-chinese/ru/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — «Я тебя люблю» на китайском — 我爱你 wǒ ài nǐ. Как это произнести, что ответить, чем отличается «ты мне нравишься» и почему 520 — число любви.
+- [«Спасибо» на китайском: как сказать](https://pandarin.me/thank-you-in-chinese/ru/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — «Спасибо» по-китайски — 谢谢 xièxie. Как это произнести, как сказать «большое спасибо» и что ответить, когда благодарят тебя.
+- [Китайские фамилии: список с пиньинем](https://pandarin.me/chinese-surnames/ru/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — 20 самых частых китайских фамилий с иероглифами, пиньинем и значением: Ван, Ли, Чжан, Лю, Чэнь. Двойные фамилии и ответ, почему Чэнь и Чан — одно и то же.
+- [«С днём рождения» на китайском](https://pandarin.me/happy-birthday-in-chinese/ru/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — «С днём рождения» по-китайски — 生日快乐 shēngrì kuàilè. Как это произнести, что пожелать, как спеть песню и почему нельзя дарить часы.
 - [Как учить китайский: сравнение способов](https://pandarin.me/compare/ru/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Честное сравнение способов учить китайский язык с нуля: репетитор, учебник, фильмы и сериалы, приложение. Что даёт каждый и как их сочетать.
 
 ---

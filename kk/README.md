@@ -36,7 +36,7 @@
 | HSK 6 | 1 800 | [Оқу](hsk-6-vocabulary-list.md) | [Басып шығаруға PDF](hsk-6-vocabulary-list.pdf) | [Кесте (CSV)](hsk-6-vocabulary-list.csv) |
 | HSK 7–9 | 5 600 | [Оқу](hsk-7-9-vocabulary-list.md) | [Басып шығаруға PDF](hsk-7-9-vocabulary-list.pdf) | [Кесте (CSV)](hsk-7-9-vocabulary-list.csv) |
 
-Сөздер мен пиньинь — HSK 3.0 ресми бағдарламасы бойынша (2025 жылғы қараша). Аударма — Pandarin. Жаңартылған күні: 2026-12-22.
+Сөздер мен пиньинь — HSK 3.0 ресми бағдарламасы бойынша (2025 жылғы қараша). Аударма — Pandarin. Жаңартылған күні: 2026-12-26.
 
 ➡️ **[HSK 1–9 барлық 11 000 сөзі алты тілдегі аудармасымен бір кестеде (CSV)](../hsk-3.0-vocabulary-all-languages.csv)**
 
@@ -131,6 +131,14 @@ Pandarin App Store мен Google Play-ге шығуға дайындалып ж�
 - [Балаларға арналған қытай тілі](https://pandarin.me/chinese-for-kids/kk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Баламен қытай тілін қалай бастау керек: қанша уақыт оқу, пиньині бар алғашқы сөздер, үйдегі ойындар, балалардың YCT емтиханы және қызығын сақтау.
 - [Қытай тілін дорамамен үйрену](https://pandarin.me/learn-chinese-with-dramas/kk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Қытай тілін дорамамен қалай үйрену керек: қай сериалдан бастау, пиньинь мен аудармасы бар субтитрмен көру және әр серияда кездесетін 8 тіркес.
 - [Қытай тілін қалай оқытады: сабақ жоспары](https://pandarin.me/how-to-teach-chinese/kk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Қытай тілінен жеке сабақ қалай өтеді: 60 минуттық жоспар, не жазу керек, неше сөз беру керек және оқушы шынымен орындайтын үй жұмысы.
+- [Қытай есімдері: қыздар мен ұлдар](https://pandarin.me/chinese-names/kk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Иероглифі, пиньині және мағынасы бар нағыз қытай есімдері: 13 қыз есімі, 16 ұл есімі, 12 классикалық таңба. Қытайдың ресми есеп деректері бойынша.
+- [HSK 2 сөздері: аудармасы бар тізім](https://pandarin.me/hsk-2-words/kk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — HSK 3.0 бағдарламасы бойынша HSK 2 деңгейінің 200 жаңа сөзі: иероглиф, пиньинь, аударма. Емтихан қалай өтеді және сөздерді қалай жаттау керек.
+- [HSK 3 сөздері: аудармасы бар тізім](https://pandarin.me/hsk-3-words/kk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — HSK 3.0 бағдарламасы бойынша HSK 3 деңгейінің 500 жаңа сөзі: иероглиф, пиньинь, аударма. Емтихан қалай өтеді және сөздерді қалай жаттау керек.
+- [HSK 4 сөздері: аудармасы бар тізім](https://pandarin.me/hsk-4-words/kk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — HSK 3.0 бағдарламасы бойынша HSK 4 деңгейінің 1000 жаңа сөзі: иероглиф, пиньинь, аударма. Емтихан қалай өтеді және сөздерді қалай жаттау керек.
+- [Қытайша «мен сені сүйемін»](https://pandarin.me/i-love-you-in-chinese/kk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Қытайша «мен сені сүйемін» — 我爱你 wǒ ài nǐ. Қалай айтылады, не деп жауап беру керек, «сен маған ұнайсың» деген не және 520 неге махаббат саны.
+- [Қытайша «рақмет» қалай айтылады](https://pandarin.me/thank-you-in-chinese/kk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Қытайша «рақмет» — 谢谢 xièxie. Қалай айтылады, «көп рақмет» деген қалай болады және саған рақмет айтса, не деп жауап беру керек.
+- [Қытай тектері: пиньиньмен тізім](https://pandarin.me/chinese-surnames/kk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Ең көп тараған 20 қытай тегі: иероглифі, пиньині және мағынасы. Екі иероглифті тектер және Chen мен Chan неге бір тек екені туралы.
+- [Қытайша «туған күніңмен»](https://pandarin.me/happy-birthday-in-chinese/kk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Қытайша «туған күніңмен» — 生日快乐 shēngrì kuàilè. Қалай айтылады, не тілеуге болады, ән қалай айтылады және неге сағат сыйламайды.
 - [Қытай тілін үйрену жолдары: салыстыру](https://pandarin.me/compare/kk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Қытай тілін нөлден үйренудің жолдарын адал салыстыру: репетитор, оқулық, фильмдер мен сериалдар, қосымша. Әрқайсысы не береді және қалай ұштастыру керек.
 
 ---

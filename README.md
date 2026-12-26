@@ -36,7 +36,7 @@ The official website is pandarin.me. Pandarin is not connected with other projec
 | HSK 6 | 1,800 | [Read](en/hsk-6-vocabulary-list.md) | [PDF to print](en/hsk-6-vocabulary-list.pdf) | [Table (CSV)](en/hsk-6-vocabulary-list.csv) |
 | HSK 7–9 | 5,600 | [Read](en/hsk-7-9-vocabulary-list.md) | [PDF to print](en/hsk-7-9-vocabulary-list.pdf) | [Table (CSV)](en/hsk-7-9-vocabulary-list.csv) |
 
-The words and pinyin follow the official HSK 3.0 syllabus (November 2025). The translations are by Pandarin. Updated: 2026-12-22.
+The words and pinyin follow the official HSK 3.0 syllabus (November 2025). The translations are by Pandarin. Updated: 2026-12-26.
 
 ➡️ **[All 11,000 words of HSK 1–9 with six translations in one table (CSV)](hsk-3.0-vocabulary-all-languages.csv)**
 
@@ -131,6 +131,14 @@ An explanation in your language after every mistake, all of HSK 1–9 in one cou
 - [Chinese for Kids: How to Start](https://pandarin.me/chinese-for-kids/en/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — How to start Chinese with your child: how long to practice, first words with pinyin, five games for home, the YCT test and how to keep it fun.
 - [Learn Chinese with Dramas](https://pandarin.me/learn-chinese-with-dramas/en/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — How to learn Chinese with dramas: which shows to start with, how to watch with pinyin subtitles, and 8 phrases you hear in almost every episode.
 - [How to Teach Chinese: A Lesson Plan](https://pandarin.me/how-to-teach-chinese/en/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — How to teach Chinese one-on-one: a 60-minute lesson plan, what to write down, how many new words to give, and homework your students will really do.
+- [Chinese Names for Girls and Boys](https://pandarin.me/chinese-names/en/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Real Chinese names with characters, pinyin, and meanings: 13 girl names, 16 boy names, and 12 classics. Based on China’s official name reports.
+- [HSK 2 Word List with Pinyin](https://pandarin.me/hsk-2-words/en/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — The full HSK 2 word list for HSK 3.0: 200 new words with characters, pinyin, and meanings. Plus what the test looks like and how to learn the words.
+- [HSK 3 Word List with Pinyin](https://pandarin.me/hsk-3-words/en/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — The full HSK 3 word list for HSK 3.0: 500 new words with characters, pinyin, and meanings. Plus what the test looks like and how to learn the words.
+- [HSK 4 Word List with Pinyin](https://pandarin.me/hsk-4-words/en/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — The full HSK 4 word list for HSK 3.0: 1,000 new words with characters, pinyin, and meanings. Plus what the test looks like and how to learn the words.
+- [I Love You in Chinese, with Pinyin](https://pandarin.me/i-love-you-in-chinese/en/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — “I love you” in Chinese is 我爱你 wǒ ài nǐ. Learn how to pronounce it, how to answer, when to say “I like you” instead, and why 520 means love.
+- [Thank You in Chinese, with Pinyin](https://pandarin.me/thank-you-in-chinese/en/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — “Thank you” in Chinese is 谢谢 xièxie. Learn how to pronounce it, how to say “thank you very much,” and how to answer when someone thanks you.
+- [Chinese Surnames: List with Pinyin](https://pandarin.me/chinese-surnames/en/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — The 20 most common Chinese surnames with characters, pinyin and meanings: Wang, Li, Zhang, Liu, Chen. Plus why Chen and Chan are the same last name.
+- [Happy Birthday in Chinese, with Pinyin](https://pandarin.me/happy-birthday-in-chinese/en/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — “Happy birthday” in Chinese is 生日快乐 shēngrì kuàilè. Learn how to pronounce it, what to wish, how to sing the song, and why a clock is a bad gift.
 - [How to learn Chinese: ways compared](https://pandarin.me/compare/en/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — An honest comparison of ways to learn Chinese from zero: a tutor, a textbook, films and TV shows, an app. What each one gives you and how to combine them.
 
 ---

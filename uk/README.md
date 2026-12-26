@@ -36,7 +36,7 @@
 | HSK 6 | 1 800 | [Читати](hsk-6-vocabulary-list.md) | [PDF для друку](hsk-6-vocabulary-list.pdf) | [Таблиця (CSV)](hsk-6-vocabulary-list.csv) |
 | HSK 7–9 | 5 600 | [Читати](hsk-7-9-vocabulary-list.md) | [PDF для друку](hsk-7-9-vocabulary-list.pdf) | [Таблиця (CSV)](hsk-7-9-vocabulary-list.csv) |
 
-Слова й піньїнь — за офіційною програмою HSK 3.0 (листопад 2025). Переклад — Pandarin. Оновлено: 2026-12-22.
+Слова й піньїнь — за офіційною програмою HSK 3.0 (листопад 2025). Переклад — Pandarin. Оновлено: 2026-12-26.
 
 ➡️ **[Усі 11 000 слів HSK 1–9 із шістьма перекладами в одній таблиці (CSV)](../hsk-3.0-vocabulary-all-languages.csv)**
 
@@ -131,6 +131,14 @@ Pandarin готується до виходу в App Store і Google Play. Ці�
 - [Китайська для дітей: з чого почати](https://pandarin.me/chinese-for-kids/uk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Як почати вчити китайську з дитиною: скільки вчитися, перші слова з піньїнем, ігри вдома, дитячий іспит YCT і як не відбити інтерес.
 - [Китайська за дорамами: як вчити](https://pandarin.me/learn-chinese-with-dramas/uk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Як вчити китайську за дорамами: з яких серіалів почати, як дивитися з піньїнем і перекладом, 8 фраз із кожної серії та помилки новачків.
 - [Як викладати китайську: план уроку](https://pandarin.me/how-to-teach-chinese/uk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Як вести уроки китайської один на один: план на 60 хвилин, що записувати, скільки слів давати, яке домашнє завдання давати і як не втрачати учнів.
+- [Китайські імена: жіночі та чоловічі](https://pandarin.me/chinese-names/uk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Справжні китайські імена з ієрогліфами, піньїнем і значенням: 13 жіночих, 16 чоловічих і 12 класичних. Найпопулярніші імена Китаю за даними поліції.
+- [Слова HSK 2: список із перекладом](https://pandarin.me/hsk-2-words/uk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Усі 200 нових слів HSK 2 за програмою HSK 3.0: ієрогліфи, піньїнь і переклад. Скільки ієрогліфів треба, як влаштовано іспит і як учити слова.
+- [Слова HSK 3: список із перекладом](https://pandarin.me/hsk-3-words/uk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Усі 500 нових слів HSK 3 за програмою HSK 3.0: ієрогліфи, піньїнь і переклад. Скільки ієрогліфів треба, як влаштовано іспит і як учити слова.
+- [Слова HSK 4: список із перекладом](https://pandarin.me/hsk-4-words/uk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Усі 1000 нових слів HSK 4 за програмою HSK 3.0: ієрогліфи, піньїнь і переклад. Скільки ієрогліфів треба, як влаштовано іспит і як учити слова.
+- [«Я тебе кохаю» китайською](https://pandarin.me/i-love-you-in-chinese/uk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — «Я тебе кохаю» китайською — 我爱你 wǒ ài nǐ. Як це вимовити, що відповісти, чим відрізняється «ти мені подобаєшся» і чому 520 — число кохання.
+- [«Дякую» китайською: як сказати](https://pandarin.me/thank-you-in-chinese/uk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — «Дякую» китайською — 谢谢 xièxie. Як це вимовити, як сказати «дуже дякую» і що відповісти, коли дякують тобі.
+- [Китайські прізвища: список із піньїнем](https://pandarin.me/chinese-surnames/uk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — 20 найчастіших китайських прізвищ з ієрогліфами, піньїнем і значенням: Ван, Лі, Чжан, Лю, Чень. Подвійні прізвища і чому Чень та Чан — одне й те саме.
+- [«З днем народження» китайською](https://pandarin.me/happy-birthday-in-chinese/uk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — «З днем народження» китайською — 生日快乐 shēngrì kuàilè. Як це вимовити, що побажати, як заспівати пісню і чому не дарують годинник.
 - [Як вивчати китайську: порівняння способів](https://pandarin.me/compare/uk/?utm_source=github&utm_medium=referral&utm_campaign=hsk-lists&utm_content=articles) — Чесне порівняння способів вивчати китайську мову з нуля: репетитор, підручник, фільми й серіали, застосунок. Що дає кожен і як їх поєднувати.
 
 ---
